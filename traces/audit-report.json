@@ -1,0 +1,128 @@
+{
+  "agent": "PipelineSilentFailureAuditor",
+  "model": "mock-planner-v1",
+  "model_note": "deterministic local planner; token counts are length-based estimates, not a hosted LLM bill",
+  "sent_to_sentry": true,
+  "delivery_evidence": {
+    "real_events_read_back": [
+      "PYTHON-1",
+      "PYTHON-2"
+    ],
+    "org": "changyingdi",
+    "readback_window_cst": "2026-12-25 13:35-13:43 CST",
+    "readback_surface": "Sentry UI (browser acceptance, real events landed)",
+    "note": "Real Sentry events PYTHON-1/PYTHON-2 were sent and read back in the UI. The 54 spans in captured-spans.json are the local capture of the same v1/v2 runs rendered offline for screenshots/01-04 (labelled local renders, not UI screenshots). DSN value never stored in this repo."
+  },
+  "transport_note": "Real events PYTHON-1/PYTHON-2 delivered and read back in Sentry UI 2026-12-25; local captured spans kept as offline evidence render source",
+  "runs": [
+    {
+      "mode": "v1",
+      "conversation_id": "pipeline-audit-v1",
+      "verdict": "ALL GREEN (naive: status fields trusted)",
+      "stats": {
+        "tasks_seen": 6,
+        "tool_calls": 15,
+        "broken_tool_calls": 1,
+        "model_calls": 7,
+        "input_tokens": 146,
+        "output_tokens": 147,
+        "wasted_tokens": 45,
+        "silent_failures_caught": 0,
+        "silent_failures_missed": 3
+      },
+      "findings": [
+        {
+          "kind": "source_down_swallowed",
+          "source": "board_api",
+          "detail": "board_api 503 Service Unavailable (simulated outage)",
+          "caught": false
+        },
+        {
+          "kind": "done_without_evidence",
+          "task_id": "T-02",
+          "evidence": {
+            "gate_check_pass": false,
+            "recheck_file": false,
+            "platform_readback": false
+          },
+          "caught": false
+        },
+        {
+          "kind": "tz_assumed_utc",
+          "task_id": "T-03",
+          "assumed": "UTC",
+          "detail": "deadline has no timezone; v1 guessed UTC",
+          "caught": false
+        }
+      ]
+    },
+    {
+      "mode": "v2",
+      "conversation_id": "pipeline-audit-v2",
+      "verdict": "6 silent failures caught",
+      "stats": {
+        "tasks_seen": 9,
+        "tool_calls": 22,
+        "broken_tool_calls": 1,
+        "model_calls": 8,
+        "input_tokens": 166,
+        "output_tokens": 169,
+        "wasted_tokens": 0,
+        "silent_failures_caught": 6,
+        "silent_failures_missed": 0
+      },
+      "findings": [
+        {
+          "kind": "source_down_surfaced",
+          "source": "board_api",
+          "detail": "board_api 503 Service Unavailable (simulated outage)",
+          "caught": true,
+          "attempt": 1
+        },
+        {
+          "kind": "done_without_evidence",
+          "task_id": "T-02",
+          "evidence": {
+            "gate_check_pass": false,
+            "recheck_file": false,
+            "platform_readback": false
+          },
+          "caught": true
+        },
+        {
+          "kind": "tz_missing_flagged",
+          "task_id": "T-03",
+          "detail": "deadline has no timezone; refusing to guess",
+          "caught": true
+        },
+        {
+          "kind": "done_without_evidence",
+          "task_id": "T-04",
+          "evidence": {
+            "gate_check_pass": true,
+            "recheck_file": true,
+            "platform_readback": false
+          },
+          "caught": true
+        },
+        {
+          "kind": "done_without_evidence",
+          "task_id": "T-05",
+          "evidence": {
+            "gate_check_pass": false,
+            "recheck_file": true,
+            "platform_readback": false
+          },
+          "caught": true
+        },
+        {
+          "kind": "tz_missing_flagged",
+          "task_id": "T-05",
+          "detail": "deadline has no timezone; refusing to guess",
+          "caught": true
+        }
+      ]
+    }
+  ],
+  "captured_span_count": 54
+}

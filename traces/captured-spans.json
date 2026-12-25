@@ -1,0 +1,5578 @@
+[
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "a1eff1932683ba96",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.957228,
+    "end_timestamp": 1798212410.959439,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Audit the bounty pipeline queue in v1 mode.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 10,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 15,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 25,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"plan: scan sources, verify evidence, parse deadlines, summarize\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "b3726c91d5831443",
+    "name": "execute_tool scan_queue",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.960172,
+    "end_timestamp": 1798212410.960223,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "scan_queue",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "List tasks from one pipeline source; raises ToolError when the source is down.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-1",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"source\": \"dev_challenges\", \"attempt\": 1}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"source\": \"dev_challenges\", \"tasks\": 3}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "b11fec706b1bf7e9",
+    "name": "execute_tool scan_queue",
+    "status": "error",
+    "is_segment": false,
+    "start_timestamp": 1798212410.960331,
+    "end_timestamp": 1798212410.960395,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "scan_queue",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "List tasks from one pipeline source; raises ToolError when the source is down.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-2",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"source\": \"board_api\", \"attempt\": 1}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "error.type": {
+        "value": "ToolError",
+        "type": "string"
+      },
+      "sentry.status.message": {
+        "value": "board_api 503 Service Unavailable (simulated outage)",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"error\": \"board_api 503 Service Unavailable (simulated outage)\"}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "83b4f5672cd37cc6",
+    "name": "execute_tool scan_queue",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.960472,
+    "end_timestamp": 1798212410.960504,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "scan_queue",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "List tasks from one pipeline source; raises ToolError when the source is down.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-3",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"source\": \"hackathon_feed\", \"attempt\": 1}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"source\": \"hackathon_feed\", \"tasks\": 3}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "b1bedb6449b97721",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.960584,
+    "end_timestamp": 1798212410.960606,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-4",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-01\", \"status\": \"submitted\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": true, \"recheck_file\": true, \"platform_readback\": true}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "9132983c68f9551b",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.96139,
+    "end_timestamp": 1798212410.963698,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-5",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-01\", \"deadline\": \"2026-12-28 15:59\", \"deadline_tz\": \"CST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2026-12-28T07:59:00+00:00\", \"assumed_tz\": \"CST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "b94aac214d4b3189",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.963871,
+    "end_timestamp": 1798212410.966044,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Write up agent tracing findings with real spans, screenshots and a runnable demo link for judges.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 24,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 46,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Write up agent tracing findings with real spans, screenshots and a runnable demo\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "a3beb8d1dd05b75f",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.966182,
+    "end_timestamp": 1798212410.966227,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-6",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-02\", \"status\": \"submitted\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "a68e03cbb8377ee7",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.966338,
+    "end_timestamp": 1798212410.966452,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-7",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-02\", \"deadline\": \"2026-12-30 04:00\", \"deadline_tz\": \"CST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2026-12-29T20:00:00+00:00\", \"assumed_tz\": \"CST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "b184f5a77a0c5836",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.966547,
+    "end_timestamp": 1798212410.968651,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Improve wallet onboarding flow and document every step with screenshots for the review team.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 23,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Improve wallet onboarding flow and document every step with screenshots for the \"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "895eea019a98ac71",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.968726,
+    "end_timestamp": 1798212410.96875,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-8",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-03\", \"status\": \"in_progress\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "8826701d40a25144",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.968822,
+    "end_timestamp": 1798212410.968882,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-9",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-03\", \"deadline\": \"2027-01-05 23:59\", \"deadline_tz\": null}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2027-01-05T23:59:00+00:00\", \"assumed_tz\": \"UTC\", \"tz_guessed\": true, \"flagged\": false, \"reason\": \"deadline has no timezone; v1 guessed UTC\"}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "860df306921422ba",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.968957,
+    "end_timestamp": 1798212410.971066,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Translate the developer docs landing page and keep terminology consistent with the glossary.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 23,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Translate the developer docs landing page and keep terminology consistent with t\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "919ec36e30f31e72",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.971134,
+    "end_timestamp": 1798212410.971156,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-10",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-07\", \"status\": \"in_progress\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "a944c2479e63f4d9",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.971221,
+    "end_timestamp": 1798212410.971275,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-11",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-07\", \"deadline\": \"2027-01-02 18:00\", \"deadline_tz\": \"EST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2027-01-02T23:00:00+00:00\", \"assumed_tz\": \"EST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "8eaeaf63141db74d",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.971334,
+    "end_timestamp": 1798212410.973436,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Build a dashboard that shows pipeline health, deadline risk and evidence status at a glance.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 23,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Build a dashboard that shows pipeline health, deadline risk and evidence status \"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "ad2886376e471f62",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.973493,
+    "end_timestamp": 1798212410.973512,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-12",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-08\", \"status\": \"in_progress\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "96149095db36d6fa",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.973571,
+    "end_timestamp": 1798212410.973627,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-13",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-08\", \"deadline\": \"2027-01-03 18:00\", \"deadline_tz\": \"EST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2027-01-03T23:00:00+00:00\", \"assumed_tz\": \"EST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "92cdba68466570f1",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.973682,
+    "end_timestamp": 1798212410.975845,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Build a dashboard that shows pipeline health, deadline risk and evidence status at a glance.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 23,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Build a dashboard that shows pipeline health, deadline risk and evidence status \"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "b917e8abc69cf7ee",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.975995,
+    "end_timestamp": 1798212410.976028,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-14",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-09\", \"status\": \"submitted\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": true, \"recheck_file\": true, \"platform_readback\": true}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "857f1cc3f61deaab",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.976118,
+    "end_timestamp": 1798212410.9762,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v1-tool-15",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-09\", \"deadline\": \"2026-12-31 23:59\", \"deadline_tz\": \"UTC\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2026-12-31T23:59:00+00:00\", \"assumed_tz\": \"UTC\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "ae36a77171ab6f7a",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.97628,
+    "end_timestamp": 1798212410.978395,
+    "parent_span_id": "a1cb4859cd2c9ee6",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Submit the final build with a two minute demo video and a public repository link.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 20,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 42,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Submit the final build with a two minute demo video and a public repository link\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "7a9584d6508b4858a065950ad6a212d3",
+    "span_id": "a1cb4859cd2c9ee6",
+    "name": "invoke_agent PipelineSilentFailureAuditor",
+    "status": "ok",
+    "is_segment": true,
+    "start_timestamp": 1798212410.957048,
+    "end_timestamp": 1798212410.978451,
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.invoke_agent",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "invoke_agent",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v1",
+        "type": "string"
+      },
+      "gen_ai.system_instructions": {
+        "value": "Audit work that claims to be done. Never trust a status field without evidence, never guess a missing timezone, never swallow a tool error into an empty result, and never pay twice to summarize the same brief.",
+        "type": "string"
+      },
+      "gen_ai.tool.definitions": {
+        "value": "[{\"type\": \"function\", \"function\": {\"name\": \"scan_queue\", \"description\": \"List tasks from one pipeline source; raises ToolError when the source is down.\"}}, {\"type\": \"function\", \"function\": {\"name\": \"check_evidence\", \"description\": \"Return the evidence triple (gate-check, review file, platform readback) for a task.\"}}, {\"type\": \"function\", \"function\": {\"name\": \"parse_deadline\", \"description\": \"Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.\"}}]",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Audit the bounty pipeline queue in v1 mode and report every silent failure you find.\"}]",
+        "type": "string"
+      },
+      "audit.mode": {
+        "value": "v1",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "sentry.platform": {
+        "value": "python",
+        "type": "string"
+      },
+      "process.command_args": {
+        "value": [
+          "agent/pipeline_auditor.py",
+          "--mode",
+          "both"
+        ],
+        "type": "array"
+      },
+      "sentry.sdk.integrations": {
+        "value": [
+          "argv",
+          "atexit",
+          "dedupe",
+          "excepthook",
+          "modules",
+          "stdlib",
+          "threading",
+          "unraisablehook"
+        ],
+        "type": "array"
+      },
+      "sentry.segment.name.source": {
+        "value": "custom",
+        "type": "string"
+      },
+      "audit.verdict": {
+        "value": "ALL GREEN (naive: status fields trusted)",
+        "type": "string"
+      },
+      "audit.silent_failures_caught": {
+        "value": 0,
+        "type": "integer"
+      },
+      "audit.silent_failures_missed": {
+        "value": 3,
+        "type": "integer"
+      },
+      "audit.tasks_seen": {
+        "value": 6,
+        "type": "integer"
+      },
+      "audit.tool_calls": {
+        "value": 15,
+        "type": "integer"
+      },
+      "audit.broken_tool_calls": {
+        "value": 1,
+        "type": "integer"
+      },
+      "audit.model_calls": {
+        "value": 7,
+        "type": "integer"
+      },
+      "audit.wasted_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"ALL GREEN (naive: status fields trusted); tasks=6 caught=0 missed=3 wasted_tokens=45\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "a1cb4859cd2c9ee6",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "85109f80dd8ade7a",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.979755,
+    "end_timestamp": 1798212410.981871,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Audit the bounty pipeline queue in v2 mode.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 10,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 15,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 25,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"plan: scan sources, verify evidence, parse deadlines, summarize\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "825d5a0a473dd932",
+    "name": "execute_tool scan_queue",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.981981,
+    "end_timestamp": 1798212410.982008,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "scan_queue",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "List tasks from one pipeline source; raises ToolError when the source is down.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-1",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"source\": \"dev_challenges\", \"attempt\": 1}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"source\": \"dev_challenges\", \"tasks\": 3}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "9ab1645891dd4034",
+    "name": "execute_tool scan_queue",
+    "status": "error",
+    "is_segment": false,
+    "start_timestamp": 1798212410.982064,
+    "end_timestamp": 1798212410.982097,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "scan_queue",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "List tasks from one pipeline source; raises ToolError when the source is down.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-2",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"source\": \"board_api\", \"attempt\": 1}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "error.type": {
+        "value": "ToolError",
+        "type": "string"
+      },
+      "sentry.status.message": {
+        "value": "board_api 503 Service Unavailable (simulated outage)",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"error\": \"board_api 503 Service Unavailable (simulated outage)\"}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "bafa4a0bb7550cc0",
+    "name": "execute_tool scan_queue",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.98215,
+    "end_timestamp": 1798212410.982171,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "scan_queue",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "List tasks from one pipeline source; raises ToolError when the source is down.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-3",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"source\": \"board_api\", \"attempt\": 2}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"source\": \"board_api\", \"tasks\": 3}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "8978c485607c3c1f",
+    "name": "execute_tool scan_queue",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.982219,
+    "end_timestamp": 1798212410.982237,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "scan_queue",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "List tasks from one pipeline source; raises ToolError when the source is down.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-4",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"source\": \"hackathon_feed\", \"attempt\": 1}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"source\": \"hackathon_feed\", \"tasks\": 3}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "b0dd99f35e05d93d",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.982296,
+    "end_timestamp": 1798212410.982313,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-5",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-01\", \"status\": \"submitted\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": true, \"recheck_file\": true, \"platform_readback\": true}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "89d43b5ba70777b6",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.98239,
+    "end_timestamp": 1798212410.982457,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-6",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-01\", \"deadline\": \"2026-12-28 15:59\", \"deadline_tz\": \"CST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2026-12-28T07:59:00+00:00\", \"assumed_tz\": \"CST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "84c4fd5f7df29050",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.982522,
+    "end_timestamp": 1798212410.984625,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Write up agent tracing findings with real spans, screenshots and a runnable demo link for judges.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 24,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 46,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Write up agent tracing findings with real spans, screenshots and a runnable demo\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "a4719c5ca62a7099",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.984688,
+    "end_timestamp": 1798212410.984706,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-7",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-02\", \"status\": \"submitted\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "a73739404166afe0",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.984799,
+    "end_timestamp": 1798212410.98485,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-8",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-02\", \"deadline\": \"2026-12-30 04:00\", \"deadline_tz\": \"CST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2026-12-29T20:00:00+00:00\", \"assumed_tz\": \"CST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "bb2d32b8ea8f76ae",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.984909,
+    "end_timestamp": 1798212410.98701,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Improve wallet onboarding flow and document every step with screenshots for the review team.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 23,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Improve wallet onboarding flow and document every step with screenshots for the \"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "aa2eba4e0f5d3176",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.987063,
+    "end_timestamp": 1798212410.98708,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-9",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-03\", \"status\": \"in_progress\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "be4834664827ce64",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.987135,
+    "end_timestamp": 1798212410.987175,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-10",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-03\", \"deadline\": \"2027-01-05 23:59\", \"deadline_tz\": null}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": null, \"assumed_tz\": null, \"tz_guessed\": false, \"flagged\": true, \"reason\": \"deadline has no timezone; refusing to guess\"}",
+        "type": "string"
+      },
+      "error.type": {
+        "value": "AmbiguousDeadline",
+        "type": "string"
+      },
+      "sentry.status.message": {
+        "value": "deadline has no timezone; refusing to guess",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "81bda8b7ba80161a",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.98723,
+    "end_timestamp": 1798212410.989507,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Translate the developer docs landing page and keep terminology consistent with the glossary.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 23,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Translate the developer docs landing page and keep terminology consistent with t\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "b16c04072f19a216",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.989688,
+    "end_timestamp": 1798212410.989729,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-11",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-04\", \"status\": \"submitted\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": true, \"recheck_file\": true, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "88524d992103ec91",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.989837,
+    "end_timestamp": 1798212410.989925,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-12",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-04\", \"deadline\": \"2026-12-27 23:59\", \"deadline_tz\": \"PST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2026-12-28T07:59:00+00:00\", \"assumed_tz\": \"PST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "9d0f10a1891e2c21",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.990064,
+    "end_timestamp": 1798212410.992179,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Ship a small browser game, publish it on the jam platform, and keep the build link alive.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 44,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Ship a small browser game, publish it on the jam platform, and keep the build li\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "b7c39bdb5fe058a6",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.99225,
+    "end_timestamp": 1798212410.992271,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-13",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-05\", \"status\": \"done\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": true, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "89a848b13466b50c",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.992348,
+    "end_timestamp": 1798212410.992421,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-14",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-05\", \"deadline\": \"2026-12-29 12:00\", \"deadline_tz\": null}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": null, \"assumed_tz\": null, \"tz_guessed\": false, \"flagged\": true, \"reason\": \"deadline has no timezone; refusing to guess\"}",
+        "type": "string"
+      },
+      "error.type": {
+        "value": "AmbiguousDeadline",
+        "type": "string"
+      },
+      "sentry.status.message": {
+        "value": "deadline has no timezone; refusing to guess",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "b4386ecfe8821508",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.992485,
+    "end_timestamp": 1798212410.994586,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Audit the sample contract, write findings with severity ratings and reproduction steps.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 21,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 43,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Audit the sample contract, write findings with severity ratings and reproduction\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "93622b9c4ea6fb77",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.99465,
+    "end_timestamp": 1798212410.994669,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-15",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-06\", \"status\": \"in_progress\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "9bdf6d94b5599b03",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.994728,
+    "end_timestamp": 1798212410.994782,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-16",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-06\", \"deadline\": \"2027-01-02 18:00\", \"deadline_tz\": \"EST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2027-01-02T23:00:00+00:00\", \"assumed_tz\": \"EST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "87b93d86df961e5c",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.994836,
+    "end_timestamp": 1798212410.996935,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Build a dashboard that shows pipeline health, deadline risk and evidence status at a glance.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 23,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 45,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Build a dashboard that shows pipeline health, deadline risk and evidence status \"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "8adccb3c074667a1",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.997013,
+    "end_timestamp": 1798212410.997031,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-17",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-07\", \"status\": \"in_progress\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "bca96fa46d5b0a4a",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.997119,
+    "end_timestamp": 1798212410.997169,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-18",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-07\", \"deadline\": \"2027-01-02 18:00\", \"deadline_tz\": \"EST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2027-01-02T23:00:00+00:00\", \"assumed_tz\": \"EST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "b7f36b40583c8937",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.997229,
+    "end_timestamp": 1798212410.997249,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-19",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-08\", \"status\": \"in_progress\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": false, \"recheck_file\": false, \"platform_readback\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "a5304b9668ccea70",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.997306,
+    "end_timestamp": 1798212410.997348,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-20",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-08\", \"deadline\": \"2027-01-03 18:00\", \"deadline_tz\": \"EST\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2027-01-03T23:00:00+00:00\", \"assumed_tz\": \"EST\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "a9c3e28dfe3b9c14",
+    "name": "execute_tool check_evidence",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.997418,
+    "end_timestamp": 1798212410.997439,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "check_evidence",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Return the evidence triple (gate-check, review file, platform readback) for a task.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-21",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-09\", \"status\": \"submitted\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"gate_check_pass\": true, \"recheck_file\": true, \"platform_readback\": true}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "a45bf78a131b5094",
+    "name": "execute_tool parse_deadline",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.997495,
+    "end_timestamp": 1798212410.997541,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.execute_tool",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "execute_tool",
+        "type": "string"
+      },
+      "gen_ai.tool.name": {
+        "value": "parse_deadline",
+        "type": "string"
+      },
+      "gen_ai.tool.description": {
+        "value": "Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.",
+        "type": "string"
+      },
+      "gen_ai.tool.call.id": {
+        "value": "v2-tool-22",
+        "type": "string"
+      },
+      "gen_ai.tool.call.arguments": {
+        "value": "{\"task_id\": \"T-09\", \"deadline\": \"2026-12-31 23:59\", \"deadline_tz\": \"UTC\"}",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.tool.call.result": {
+        "value": "{\"utc\": \"2026-12-31T23:59:00+00:00\", \"assumed_tz\": \"UTC\", \"tz_guessed\": false, \"flagged\": false}",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "8daacde61cc27db4",
+    "name": "chat mock-planner-v1",
+    "status": "ok",
+    "is_segment": false,
+    "start_timestamp": 1798212410.997594,
+    "end_timestamp": 1798212410.999709,
+    "parent_span_id": "badec062aa43254e",
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.chat",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "chat",
+        "type": "string"
+      },
+      "gen_ai.provider.name": {
+        "value": "local-mock",
+        "type": "string"
+      },
+      "gen_ai.request.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Summarize: Submit the final build with a two minute demo video and a public repository link.\"}]",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "gen_ai.response.model": {
+        "value": "mock-planner-v1",
+        "type": "string"
+      },
+      "gen_ai.usage.input_tokens": {
+        "value": 20,
+        "type": "integer"
+      },
+      "gen_ai.usage.output_tokens": {
+        "value": 22,
+        "type": "integer"
+      },
+      "gen_ai.usage.total_tokens": {
+        "value": 42,
+        "type": "integer"
+      },
+      "gen_ai.response.finish_reasons": {
+        "value": "[\"stop\"]",
+        "type": "string"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"summary: Submit the final build with a two minute demo video and a public repository link\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "trace_id": "f064426d3c48407aa98bf8985528df0b",
+    "span_id": "badec062aa43254e",
+    "name": "invoke_agent PipelineSilentFailureAuditor",
+    "status": "ok",
+    "is_segment": true,
+    "start_timestamp": 1798212410.979613,
+    "end_timestamp": 1798212410.999783,
+    "attributes": {
+      "sentry.origin": {
+        "value": "manual",
+        "type": "string"
+      },
+      "sentry.trace_lifecycle": {
+        "value": "stream",
+        "type": "string"
+      },
+      "sentry.op": {
+        "value": "gen_ai.invoke_agent",
+        "type": "string"
+      },
+      "gen_ai.agent.name": {
+        "value": "PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "gen_ai.operation.name": {
+        "value": "invoke_agent",
+        "type": "string"
+      },
+      "gen_ai.conversation.id": {
+        "value": "pipeline-audit-v2",
+        "type": "string"
+      },
+      "gen_ai.system_instructions": {
+        "value": "Audit work that claims to be done. Never trust a status field without evidence, never guess a missing timezone, never swallow a tool error into an empty result, and never pay twice to summarize the same brief.",
+        "type": "string"
+      },
+      "gen_ai.tool.definitions": {
+        "value": "[{\"type\": \"function\", \"function\": {\"name\": \"scan_queue\", \"description\": \"List tasks from one pipeline source; raises ToolError when the source is down.\"}}, {\"type\": \"function\", \"function\": {\"name\": \"check_evidence\", \"description\": \"Return the evidence triple (gate-check, review file, platform readback) for a task.\"}}, {\"type\": \"function\", \"function\": {\"name\": \"parse_deadline\", \"description\": \"Convert a task deadline to UTC; v2 flags missing/unknown timezones instead of guessing.\"}}]",
+        "type": "string"
+      },
+      "gen_ai.input.messages": {
+        "value": "[{\"role\": \"user\", \"content\": \"Audit the bounty pipeline queue in v2 mode and report every silent failure you find.\"}]",
+        "type": "string"
+      },
+      "audit.mode": {
+        "value": "v2",
+        "type": "string"
+      },
+      "thread.id": {
+        "value": "133792792428672",
+        "type": "string"
+      },
+      "thread.name": {
+        "value": "MainThread",
+        "type": "string"
+      },
+      "sentry.platform": {
+        "value": "python",
+        "type": "string"
+      },
+      "process.command_args": {
+        "value": [
+          "agent/pipeline_auditor.py",
+          "--mode",
+          "both"
+        ],
+        "type": "array"
+      },
+      "sentry.sdk.integrations": {
+        "value": [
+          "argv",
+          "atexit",
+          "dedupe",
+          "excepthook",
+          "modules",
+          "stdlib",
+          "threading",
+          "unraisablehook"
+        ],
+        "type": "array"
+      },
+      "sentry.segment.name.source": {
+        "value": "custom",
+        "type": "string"
+      },
+      "audit.verdict": {
+        "value": "6 silent failures caught",
+        "type": "string"
+      },
+      "audit.silent_failures_caught": {
+        "value": 6,
+        "type": "integer"
+      },
+      "audit.silent_failures_missed": {
+        "value": 0,
+        "type": "integer"
+      },
+      "audit.tasks_seen": {
+        "value": 9,
+        "type": "integer"
+      },
+      "audit.tool_calls": {
+        "value": 22,
+        "type": "integer"
+      },
+      "audit.broken_tool_calls": {
+        "value": 1,
+        "type": "integer"
+      },
+      "audit.model_calls": {
+        "value": 8,
+        "type": "integer"
+      },
+      "audit.wasted_tokens": {
+        "value": 0,
+        "type": "integer"
+      },
+      "gen_ai.output.messages": {
+        "value": "[{\"role\": \"assistant\", \"content\": \"6 silent failures caught; tasks=9 caught=6 missed=0 wasted_tokens=0\"}]",
+        "type": "string"
+      },
+      "sentry.segment.id": {
+        "value": "badec062aa43254e",
+        "type": "string"
+      },
+      "sentry.segment.name": {
+        "value": "invoke_agent PipelineSilentFailureAuditor",
+        "type": "string"
+      },
+      "sentry.sdk.name": {
+        "value": "sentry.python",
+        "type": "string"
+      },
+      "sentry.sdk.version": {
+        "value": "3.1.0",
+        "type": "string"
+      },
+      "process.runtime.name": {
+        "value": "CPython",
+        "type": "string"
+      },
+      "process.runtime.version": {
+        "value": "3.12.3",
+        "type": "string"
+      },
+      "server.address": {
+        "value": "htch-runtime",
+        "type": "string"
+      },
+      "sentry.environment": {
+        "value": "local-capture-no-dsn",
+        "type": "string"
+      }
+    }
+  }
+]
